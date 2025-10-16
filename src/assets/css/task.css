@@ -737,13 +737,13 @@
      background: linear-gradient(45deg, rgba(224, 163, 255, 0.2), rgba(255, 105, 180, 0.2));
 }
  .feature-row:nth-child(1) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\public\templatemo-neural-01.jpg');
+     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-01.jpg');
 }
  .feature-row:nth-child(2) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\public\templatemo-neural-02.jpg');
+     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-02.jpg');
 }
  .feature-row:nth-child(3) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\public\templatemo-neural-03.jpg');
+     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-03.jpg');
 }
  .feature-icon {
      font-size: 4rem;
@@ -1219,35 +1219,35 @@
          max-width: 280px;
          text-align: center;
     }
-    /* Update the existing hexagon styles for mobile */
+    
     .hexagon {
-        width: 280px;  /* Increased from 180px */
-        height: 320px; /* Increased from 200px */
-        margin: 30px auto; /* Center and add more spacing */
+        width: 280px;  
+        height: 320px; 
+        margin: 30px auto; 
     }
     
     .hexagon-inner {
-        padding: 60px 35px; /* More padding for larger content area */
+        padding: 60px 35px; 
     }
     
     .hexagon-icon {
-        font-size: 3.5rem; /* Larger icon */
+        font-size: 3.5rem; 
         margin-bottom: 25px;
     }
     
     .hexagon h4 {
-        font-size: 1.6rem; /* Larger heading */
+        font-size: 1.6rem; 
         margin-bottom: 20px;
     }
     
     .hexagon p {
-        font-size: 1.1rem; /* Larger text */
-        max-width: 200px; /* More width for text */
+        font-size: 1.1rem; 
+        max-width: 200px; 
         line-height: 1.6;
     }
     
     .hexagon-container {
-        gap: 20px; /* Reduce gap since boxes are larger */
+        gap: 20px; 
     }
      .section-title {
          margin-bottom: 60px;
