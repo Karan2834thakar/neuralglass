@@ -737,13 +737,13 @@
      background: linear-gradient(45deg, rgba(224, 163, 255, 0.2), rgba(255, 105, 180, 0.2));
 }
  .feature-row:nth-child(1) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-01.jpg');
+    background-image: url("C:\Users\karan\task\neuralglass\public\templatemo-neural-01.jpg");
 }
  .feature-row:nth-child(2) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-02.jpg');
+    background-image: url("C:\Users\karan\task\neuralglass\public\templatemo-neural-01.jpg");
 }
  .feature-row:nth-child(3) .feature-visual {
-     background-image: url('C:\Users\karan\task\neuralglass\src\assets\images\templatemo-neural-03.jpg');
+    background-image: url("C:\Users\karan\task\neuralglass\public\templatemo-neural-01.jpg");
 }
  .feature-icon {
      font-size: 4rem;
